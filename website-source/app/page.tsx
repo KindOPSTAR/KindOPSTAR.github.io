@@ -1,5 +1,6 @@
 import profile from '@/data/profile.json';
 import scholar from '@/data/scholar.json';
+import HumanDataAI from '@/components/human-data-ai';
 import ResearchMap from '@/components/research-map';
 import PublicationFigure from '@/components/publication-figure';
 
@@ -12,7 +13,7 @@ const metricsDate = new Date(
   timeZone: 'UTC',
 });
 const nav = [
-  ['research-map', 'Research'],
+  ['research-framework', 'Research'],
   ['publications', 'Publications'],
   ['research', 'About'],
   ['experience', 'Background'],
@@ -153,6 +154,7 @@ export default function Home() {
             </p>
           </div>
         </section>
+        <HumanDataAI />
         <ResearchMap />
         <section className="section about" id="research">
           <div className="section-label">
