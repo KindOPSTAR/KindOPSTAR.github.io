@@ -46,7 +46,7 @@
     },
     {
       "id": "pub-p10",
-      "title": "PromptShield Home: Ambient Multimodal Prompt Injection Defense for Smart-Home Agents✦",
+      "title": "PromptShield Home: Ambient Multimodal Prompt Injection Defense for Smart-Home Agents",
       "kind": "[p.10] · Poster / extended abstract · 2026",
       "authors": "Zhang, H., Li, F., Long, D., Cui, Y., Zhang, P., Zhang, Y., Xu, Q., & Fu, X.",
       "venue": "ACM UbiComp 2026 Companion · Best Poster Award Runner-Up",
@@ -71,7 +71,7 @@
       "title": "AI4Qual: A Comprehensive Field Guide to LLM-Supported Qualitative Research",
       "kind": "[tut.1] · Tutorial · 2026",
       "authors": "Zhang, H., Cai, J., Xie, J., Wu, C., Kim, C., & Carroll, J. M.",
-      "venue": "Tutorial, IUI 2026, Limassol · lead organizer and instructor",
+      "venue": "Tutorial, IUI 2026, online · lead organizer and instructor",
       "note": "Turns the whole research programme into something teachable — the practices and failure modes, not just the findings.",
       "url": "https://doi.org/10.1145/3742414.3794947",
       "tags": ["AI4Qual", "education"],
@@ -112,7 +112,7 @@
     },
     {
       "id": "pub-c4",
-      "title": "VRMN-bD: A Multimodal Natural Behavior Dataset of Immersive Human Fear Responses in VR Stand-up Interactive Games✦",
+      "title": "VRMN-bD: A Multi-modal Natural Behavior Dataset of Immersive Human Fear Responses in VR Stand-up Interactive Games",
       "kind": "[c.4] · Conference paper · 2024",
       "authors": "Zhang, H., Li, X., Sun, Y., Fu, X., Qiu, C., & Carroll, J. M.",
       "venue": "IEEE VR 2024",
@@ -159,7 +159,7 @@
       "title": "A Human-Machine Interaction System for Smart Home Environments, and Its Application Method",
       "kind": "[pat.1] · Patent · 2022",
       "authors": "Fu, X., Xu, Y.-Q., Zhang, H., Xue, C., Sun, Z., Gao, Y., & He, S.",
-      "venue": "Patent, China, CN115291718A",
+      "venue": "Patent application, China, CN115291718A",
       "note": "The human–machine interaction layer for the smart-home environment, filed as a patent.",
       "url": "https://patents.google.com/patent/CN115291718A/en",
       "tags": ["smart home"],
@@ -170,7 +170,7 @@
       "title": "Design Research and Application Practice of Integrated Experimental Platform for Smart Home",
       "kind": "[j.1] · Journal article · 2022",
       "authors": "Fu, X., Zhang, H., Xue, C., Li, X., Sun, Z., & Xu, Y.-Q.",
-      "venue": "Packaging Engineering, 43(16), 2022",
+      "venue": "Packaging Engineering, 43(16), 50–58, 108 (2022)",
       "note": "The instrumented smart-home platform everything downstream runs on — sensing hardware, capture pipeline, and the experimental protocol around it.",
       "url": "https://link.oversea.cnki.net/doi/10.19554/j.cnki.1001-3563.2022.16.005",
       "tags": ["smart home", "multimodal"],
@@ -203,7 +203,7 @@
       "title": "Twitch Third-Party Developers’ Support Seeking and Provision Practices on Discord",
       "kind": "[c.14] · Conference paper · 2026",
       "authors": "Cai, J., Zhang, H., Liu, Y., Carroll, J. M., & Yu, C.",
-      "venue": "CSCW 2026",
+      "venue": "CSCW 2026 · Proc. ACM Hum.-Comput. Interact. 10(6), CSCW173",
       "note": "Where third-party developers go for help and how they give it — the support economy underneath the tooling economy.",
       "url": "https://doi.org/10.1145/3817021",
       "tags": ["social computing"],
@@ -211,7 +211,7 @@
     },
     {
       "id": "pub-c17",
-      "title": "When the Interviewer Is a Bot: Behavior, Breakdowns, and Trust in MLLM-Led Interviews✦",
+      "title": "When the Interviewer Is a Bot: Behavior, Breakdowns, and Trust in MLLM-Led Interviews",
       "kind": "[c.15] · Conference paper · 2026",
       "authors": "Zhang, H., Chukwuma, K., Kim, C., & Carroll, J. M.",
       "venue": "HCOMP 2026",
@@ -224,7 +224,7 @@
       "id": "pub-arx1",
       "title": "“Learning Together”: AI-Mediated Support for Parental Involvement in Everyday Learning",
       "kind": "[arXiv.1] · Preprint · 2025",
-      "authors": "Li, Y., Xie, J., Ling, Y. F., Zhang, H., Wang, G., Huang, G., Yu, R., & Chen, S.",
+      "authors": "Li, Y., Xie, J., Lin, Y.-F., Zhang, H., Wang, G., Huang, G., Yu, R., & Chen, S.",
       "venue": "arXiv:2510.20123",
       "note": "AI-mediated support for parents helping children learn — the mediation sits between two people, not between a person and a task.",
       "url": "https://arxiv.org/abs/2510.20123",
@@ -236,7 +236,7 @@
       "title": "Exploring Inductive and Deductive Qualitative Coding with AI: Investigating Inter-Rater Reliability between Large Language Model and Human Coders",
       "kind": "[c.10] · Conference paper · 2025",
       "authors": "Zhang, H., Wu, C., Xie, J., Rubino, F., Graver, S., Cai, J., Kim, C., & Carroll, J. M.",
-      "venue": "AHFE 2025",
+      "venue": "AHFE 2025 · Vol. 195, 142–152",
       "note": "Measures human–LLM inter-rater reliability across both inductive and deductive coding, separating real agreement from coincidental agreement.",
       "url": "https://doi.org/10.54941/ahfe1006232",
       "tags": ["AI4Qual", "LLM evaluation"],
@@ -244,7 +244,7 @@
     },
     {
       "id": "pub-c12",
-      "title": "Zero-shot Emotion Annotation in Facial Images Using Large Multimodal Models: Benchmarking and Prospects for Multi-Class, Multi-Frame Approaches✦",
+      "title": "Zero-shot Emotion Annotation in Facial Images Using Large Multimodal Models: Benchmarking and Prospects for Multi-Class, Multi-Frame Approaches",
       "kind": "[w.2] · Workshop paper · 2025",
       "authors": "Zhang, H., & Fu, X.",
       "venue": "MRAC 2025",
@@ -266,10 +266,10 @@
     },
     {
       "id": "pub-j5",
-      "title": "Harnessing the Power of AI in Qualitative Research: Exploring, Using and Redesigning ChatGPT✦",
+      "title": "Harnessing the Power of AI in Qualitative Research: Exploring, Using and Redesigning ChatGPT",
       "kind": "[j.5] · Journal article · 2025",
       "authors": "Zhang, H., Wu, C., Xie, J., Lyu, Y., Cai, J., & Carroll, J. M.",
-      "venue": "Computers in Human Behavior: Artificial Humans, 2025",
+      "venue": "Computers in Human Behavior: Artificial Humans 4, 100144 (2025)",
       "note": "Traces the full arc from exploring ChatGPT, to using it on live projects, to redesigning it — and shows trust is negotiated at the point of re-scoping, not at first contact.",
       "url": "https://doi.org/10.1016/j.chbah.2025.100144",
       "tags": ["AI4Qual", "trust", "LLM evaluation"],
@@ -312,7 +312,7 @@
       "id": "pub-c5",
       "title": "Third-Party Developers and Tool Development for Community Management on Live Streaming Platform Twitch",
       "kind": "[c.5] · Conference paper · 2024",
-      "authors": "Cai, J., Lin, Y., Zhang, H., & Carroll, J. M.",
+      "authors": "Cai, J., Lin, Y.-F., Zhang, H., & Carroll, J. M.",
       "venue": "CHI 2024 Best Paper Honorable Mention",
       "note": "Community management on Twitch runs on tools built by unpaid third-party developers — the platform depends on labour it does not acknowledge.",
       "url": "https://doi.org/10.1145/3613904.3642787",
@@ -321,10 +321,10 @@
     },
     {
       "id": "pub-j3",
-      "title": "Understanding Fear Responses and Coping Mechanisms in VR Horror Gaming: Insights from Semi-Structured Interviews",
+      "title": "Understanding Fear Responses and Coping Mechanisms in VR Horror Gaming: Insights from Semistructured Interviews",
       "kind": "[j.3] · Journal article · 2024",
       "authors": "Zhang, H., Li, X., Fu, X., Qiu, C., Zhang, J., & Carroll, J. M.",
-      "venue": "IEEE Transactions on Games, 2024",
+      "venue": "IEEE Transactions on Games 16(4), 868–881 (2024)",
       "note": "How players actually cope with fear in VR — the reasons behind the signals that VRMN-bD records.",
       "url": "https://doi.org/10.1109/TG.2024.3403768",
       "tags": ["affective computing", "VR"],
@@ -356,8 +356,8 @@
       "id": "pub-j2",
       "title": "A Review of the Frontier Research on Future Smart Home",
       "kind": "[j.2] · Journal article · 2023",
-      "authors": "Fu, X., Zhang, H., Xue, C., Sun, T., & Xu, Y.-Q.",
-      "venue": "Science & Technology Review, 41(8), 2023",
+      "authors": "Fu, X., Zhang, H., Xue, C., & Sun, T.",
+      "venue": "Science & Technology Review, 41(8), 36–52 (2023)",
       "note": "Maps the frontier of smart-home research and locates the open problems — the survey that framed the later agent work.",
       "url": "https://doi.org/10.3981/j.issn.1000-7857.2023.08.004",
       "tags": ["smart home"],
@@ -474,7 +474,7 @@
     },
     {
       "title": "Ambient agents & AI safety",
-      "description": "Instrumenting a home to study it and giving that home an autonomous agent turn out to be the same engineering problem approached from opposite ends. At Tsinghua I built the multi-sensor testbed and the petabyte-scale pipeline behind it, which is also direct experience with the data-collection infrastructure that makes domestic privacy a live question. Years later, when multimodal models became capable enough to make decisions in that space, the obvious next question was adversarial: a home agent reads the room, and the room can be written on."
+      "description": "Instrumenting a home to study it and giving that home an autonomous agent turn out to be the same engineering problem approached from opposite ends. At Tsinghua I coordinated the development of a multi-sensor testbed and its petabyte-scale data collection infrastructure, which is also direct experience with the data-collection infrastructure that makes domestic privacy a live question. Years later, when multimodal models became capable enough to make decisions in that space, the obvious next question was adversarial: a home agent reads the room, and the room can be written on."
     },
     {
       "title": "Accessibility",
@@ -514,7 +514,7 @@
     },
     {
       "date": "Jul 2026",
-      "text": "I designed and taught AI4Qual, a full tutorial on LLM-supported qualitative research, at IUI 2026 in Limassol, and presented our AIoT home-agent architecture in the companion track."
+      "text": "I designed and taught AI4Qual, a full tutorial on LLM-supported qualitative research, online at IUI 2026, and presented our AIoT home-agent architecture in the companion track."
     },
     {
       "date": "Jun 2026",
@@ -530,7 +530,7 @@
     },
     {
       "date": "2026",
-      "text": "When the Interviewer Is a Bot appears at HCOMP 2026; our study of Twitch developers’ support practices is accepted to CSCW 2026."
+      "text": "When the Interviewer Is a Bot appears at HCOMP 2026; our study of Twitch developers’ support practices appeared at CSCW 2026."
     },
     {
       "date": "2026",
@@ -558,7 +558,7 @@
     },
     {
       "date": "May 2024",
-      "text": "Our Twitch third-party developer study received a Best Paper Honorable Mention at CHI 2024, in the top 3.7% of 4,028 submissions."
+      "text": "Our Twitch third-party developer study received a Best Paper Honorable Mention at CHI 2024."
     },
     {
       "date": "Mar 2024",
@@ -578,7 +578,7 @@
       {
         "when": "2026",
         "what": "AI4Qual, IUI 2026",
-        "det": "Lead organizer and instructor, full tutorial, Limassol, Cyprus · July 2026"
+        "det": "Lead organizer and instructor, online tutorial · July 2026"
       },
       {
         "when": "2025 – 2026",
@@ -662,7 +662,7 @@
       },
       {
         "when": "2026 –",
-        "what": "Board member, ICACHI",
+        "what": "Student Board Member, ICACHI",
         "det": "International Chinese Association of Computer Human Interaction"
       }
     ]
@@ -712,7 +712,7 @@
     {
       "when": "2024",
       "what": "CHI Best Paper Honorable Mention",
-      "det": "Third-Party Developers and Tool Development for Community Management on Twitch · Top 3.7% of submissions"
+      "det": "Third-Party Developers and Tool Development for Community Management on Twitch"
     },
     {
       "when": "2023",
