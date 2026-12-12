@@ -1,22 +1,15 @@
-import profile from '@/data/profile.json';
 import scholar from '@/data/scholar.json';
+import profile from '@/data/profile.json';
 import HumanDataAI from '@/components/human-data-ai';
 import ResearchMap from '@/components/research-map';
 import PublicationFigure from '@/components/publication-figure';
 
-const metricsDate = new Date(
-  scholar.asOf + (scholar.asOf.length === 7 ? '-01' : '') + 'T00:00:00Z',
-).toLocaleDateString('en-GB', {
-  day: scholar.asOf.length === 10 ? 'numeric' : undefined,
-  month: 'long',
-  year: 'numeric',
-  timeZone: 'UTC',
-});
 const nav = [
-  ['research-framework', 'Research'],
-  ['publications', 'Publications'],
   ['research', 'About'],
-  ['experience', 'Background'],
+  ['publications', 'Publications'],
+  ['teaching-record', 'Teaching'],
+  ['education-record', 'Background'],
+  ['research-map', 'Research map'],
 ];
 const pubs = [...profile.publications].sort(
   (a, b) =>
@@ -51,9 +44,6 @@ function Paper({ paper }: { paper: (typeof pubs)[number] }) {
             )}
         </p>
         <p className="venue">{paper.venue}</p>
-        {paper.venue.includes('Honorable Mention') && (
-          <span className="paper-award">Best Paper Honorable Mention</span>
-        )}
       </div>
     </article>
   );
@@ -66,7 +56,7 @@ export default function Home() {
       </a>
       <header className="nav">
         <a href="#" className="wordmark" aria-label="He Albert Zhang home">
-          He Zhang<span> / </span>Research
+          He Zhang
         </a>
         <nav aria-label="Main navigation">
           {nav.map(([id, label]) => (
@@ -87,7 +77,7 @@ export default function Home() {
                 He <span>“Albert”</span> Zhang
               </h1>
               <p className="role">
-                Ph.D. candidate in Informatics
+                Ph.D. candidate in Informatics · Penn State
                 <br />
                 College of Information Sciences and Technology
               </p>
@@ -115,67 +105,24 @@ export default function Home() {
               />
             </div>
           </div>
-          <div className="metrics">
-            <div>
-              <strong>
-                {scholar.citations.toLocaleString('en-US')}
-                {scholar.approximate ? '+' : ''}
-              </strong>
-              <span>Citations</span>
-            </div>
-            <div>
-              <strong>{scholar.hIndex}</strong>
-              <span>h-index</span>
-            </div>
-            {scholar.i10Index !== null && (
-              <div>
-                <strong>{scholar.i10Index}</strong>
-                <span>i10-index</span>
-              </div>
-            )}
-            <div>
-              <strong>
-                {
-                  pubs.filter((p) =>
-                    /Journal article|Conference paper|Workshop paper|Poster \/ extended abstract|Demonstration|Tutorial/.test(
-                      p.kind,
-                    ),
-                  ).length
-                }
-              </strong>
-              <span>Peer-reviewed publications</span>
-            </div>
-            <p className="metrics-source">
-              <a href={profile.links.scholar}>Google Scholar ↗</a>
-              <span aria-hidden="true">·</span>
-              <span>
-                Updated <time dateTime={scholar.asOf}>{metricsDate}</time>
-              </span>
-            </p>
-          </div>
         </section>
-        <HumanDataAI />
-        <ResearchMap />
         <section className="section about" id="research">
-          <div className="section-label">
-            <h2>About</h2>
-          </div>
+          <div className="section-label"><h2>About</h2></div>
           <div className="about-body">
             <p className="lead">
-              I develop and evaluate LLM-based and multimodal agents that
-              support research and decision-making, with a focus on reliability
-              and human oversight.
+              I study how people can check and correct AI systems that ask questions,
+              interpret evidence, and act on their behalf.
             </p>
             <p>
-              I am a Ph.D. candidate at Penn State, advised by Distinguished
-              Prof. John M. Carroll, and a student member of the Center for
-              Socially Responsible Artificial Intelligence.
+              At Penn State, I work with <strong>John M. Carroll</strong> and serve as a student affiliate
+              of the Center for Socially Responsible Artificial Intelligence.
+              In my dissertation project, <strong>AI4Qual</strong>, I build tools for interviewing
+              and qualitative analysis. I study when an AI suggestion helps a researcher
+              follow an unexpected idea and when it distracts them from listening.
             </p>
             <p>
-              My work spans AI-supported interviewing and qualitative coding,
-              multimodal interaction, accessibility, and the safety of AI agents
-              in everyday settings. I combine system building, computational
-              evaluation, and empirical studies with people.
+              My other projects explore how people use multimodal AI for accessibility,
+              how smart-home agents interpret instructions, and how touch can support relaxation in VR.
             </p>
             <details className="bio">
               <summary>
@@ -199,20 +146,17 @@ export default function Home() {
             <div>
               <h2>Selected publications</h2>
             </div>
-            <a className="text-link" href="#all-publications">
-              All {pubs.length} works ↓
-            </a>
+            <a className="text-link" href={profile.links.scholar}>Google Scholar ↗</a>
           </div>
           <div>
-            {pubs
-              .filter((p) => p.selected)
-              .map((p) => (
-                <Paper key={p.id} paper={p} />
-              ))}
+            {['[j.6]', '[c.15]', '[c.12]', '[p.10]'].map((code) => {
+              const paper = pubs.find((p) => p.kind.startsWith(code));
+              return paper ? <Paper key={paper.id} paper={paper} /> : null;
+            })}
           </div>
           <details id="all-publications" className="all-publications">
             <summary>
-              Browse the complete publication list{' '}
+              All publications, preprints & patents{' '}
               <span>{pubs.length} works +</span>
             </summary>
             {[2026, 2025, 2024, 2023, 2022].map((year) => (
@@ -264,7 +208,7 @@ export default function Home() {
             Teaching & community<span aria-hidden="true">+</span>
           </summary>
           <div className="secondary-content">
-            <div className="community">
+            <div id="teaching-record" className="community">
               <h3>Mentoring & teaching</h3>
               {profile.mentoring.paragraphs.map((p) => (
                 <p key={p}>{p}</p>
@@ -305,7 +249,7 @@ export default function Home() {
           </summary>
           <div className="secondary-content">
             <div>
-              <h3 className="subheading">Education</h3>
+              <h3 className="subheading" id="education-record">Education</h3>
               <div className="experience-list">
                 {profile.education.map((x) => (
                   <article key={x.what}>
@@ -317,6 +261,12 @@ export default function Home() {
                   </article>
                 ))}
               </div>
+              <p className="scholar-record">
+                <a href={profile.links.scholar}>Google Scholar ↗</a>{' '}
+                · {scholar.citations.toLocaleString('en-US')}{scholar.approximate ? '+' : ''} citations · h-index {scholar.hIndex}
+                {scholar.i10Index != null && <> · i10-index {scholar.i10Index}</>}
+                {' '}(<time dateTime={scholar.asOf}>{scholar.asOf}</time>)
+              </p>
               <details className="service">
                 <summary>
                   Awards & funding <span>+</span>
@@ -336,6 +286,8 @@ export default function Home() {
             </div>
           </div>
         </details>
+        <HumanDataAI />
+        <ResearchMap />
         <footer>
           <span>He “Albert” Zhang · Penn State</span>
           <a href={'mailto:' + profile.links.email}>{profile.links.email}</a>
