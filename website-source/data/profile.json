@@ -38,7 +38,7 @@
       "title": "Wolfborn: Silent Emotional Catharsis and Empathy via Pseudo-Vocalized Embodiment",
       "kind": "[demo.1] · Demonstration · 2026",
       "authors": "Zhou, X., Zhang, H., Han, Y., Gao, H., Fu, X., & Zhao, S.",
-      "venue": "DIS 2026 Companion · first author is an undergraduate mentee",
+      "venue": "DIS 2026 Companion",
       "note": "Pseudo-vocalized embodiment lets someone express and discharge emotion without making a sound — catharsis routed through the body instead of the voice.",
       "url": "https://doi.org/10.1145/3802974.3808033",
       "tags": ["embodiment", "affective computing", "VR"],
@@ -518,7 +518,7 @@
     },
     {
       "date": "Jun 2026",
-      "text": "Our demo Wolfborn was presented at DIS 2026 in Singapore — first-authored by an undergraduate I mentored from the ground up. [demo.1]"
+      "text": "We presented our demo Wolfborn at DIS 2026 in Singapore. [demo.1]"
     },
     {
       "date": "Jun 2026",
@@ -526,7 +526,7 @@
     },
     {
       "date": "Apr 2026",
-      "text": "I presented VR Calm Plus at CHI 2026 in Barcelona — the third iteration of a tangible-plus-VR system built with two undergraduate mentees."
+      "text": "I presented VR Calm Plus, a VR relaxation system with a squeezable controller, at CHI 2026 in Barcelona."
     },
     {
       "date": "2026",
@@ -569,11 +569,7 @@
       "text": "I joined a Big Ideas Grant seed award at Penn State as co-principal investigator."
     }
   ],
-  "mentoring": {
-    "paragraphs": [
-      "Since 2021 I have recruited and mentored 31 students — 18 undergraduate, 12 master’s, and 1 research assistant — across 14 institutions in China, the United States, the United Kingdom, and Hong Kong.",
-      "They contributed to 12 projects I initiated and led. I set the research questions, directed study and system design, supervised data collection and analysis, and mentored manuscript preparation. 21 mentees have co-authored peer-reviewed papers with me — several as second author, one as co-first author, and one I mentored through first authorship. Five have stayed with me across multiple projects."
-    ],
+  "teaching": {
     "items": [
       {
         "when": "2026",
