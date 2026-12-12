@@ -1118,3 +1118,53 @@ footer {
     transition: none !important;
   }
 }
+
+/* A quiet reading column above the full-width interactive map. */
+.nav,main > :is(.hero,.section,.secondary-section,footer) {max-width:920px;margin-inline:auto}
+.nav {padding-block:22px}
+.nav nav,.hero-links,.wordmark,.role,.availability,.secondary-content,summary,footer {font-size:14px}
+.nav nav {flex-wrap:wrap;row-gap:8px}
+.nav nav a {color:#414141}
+.nav nav a:hover,.paper h3 a:hover {color:var(--accent)}
+.hero {padding:40px 0 0;border-bottom:1px solid var(--border)}
+.hero-grid {grid-template-columns:minmax(0,1fr) 148px;padding-bottom:32px}
+.hero-portrait img {width:100%;border-radius:8px}
+h1 {font-size:clamp(30px,4vw,44px);font-weight:600}
+.availability {color:var(--accent);font-weight:500}
+.hero-links {margin-top:16px}
+.about {display:grid;grid-template-columns:128px minmax(0,1fr);gap:22px}
+.about-body {font-size:15px;line-height:1.7}
+.about-body .lead {font-size:19px;line-height:1.5;letter-spacing:-.012em}
+.section h2,.unified-heading h2 {font-size:21px;letter-spacing:-.02em}
+.section-heading {margin-bottom:12px}
+.paper {grid-template-columns:128px minmax(0,1fr);padding:22px 0}
+.paper h3 {font-size:16px;line-height:1.45}
+.paper h3 a {color:#242424}
+.paper h3 span,.venue {color:var(--accent)}
+.authors,.venue,.text-link,.experience-list p, .news-date,.experience-list article > span {font-size:13px}
+.paper-meta {font-size:12px}
+.secondary-section > summary,.all-publications > summary,.year {font-size:16px;font-weight:600}
+.experience-list h4,.community h3,.subheading {font-size:15px}
+.secondary-content {max-width:790px}
+.all-publications > summary {gap:16px;align-items:baseline}
+.all-publications > summary span {font-size:13px;white-space:nowrap}
+.all-publications .publication-figure {display:none}
+.all-publications .paper {padding:14px 0}
+.all-publications .paper h3 {font-size:15px}
+@media(max-width:720px){
+.nav {padding:14px 0}
+.nav nav {font-size:13px;gap:8px 14px;justify-content:flex-start}
+.wordmark {display:none}
+.hero {padding-top:24px}
+.hero-grid {grid-template-columns:minmax(0,1fr) 78px;align-items:start;gap:10px;padding-bottom:18px}
+.hero-links {gap:6px 14px}
+.about {display:block}
+.about-body .lead {font-size:17px}
+.section h2 {font-size:19px}
+.paper,.all-publications .paper {grid-template-columns:1fr;gap:8px;padding:16px 0}
+.paper-aside {display:flex;align-items:center;justify-content:space-between;gap:10px}
+.paper-aside .publication-figure {width:78px;margin:0}
+.section-heading {flex-wrap:wrap}
+.news-list article,.experience-list article {grid-template-columns:1fr;gap:2px}
+}
+.scholar-record {color:var(--muted); margin-top:16px; font-size:13px}
