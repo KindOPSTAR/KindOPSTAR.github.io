@@ -203,18 +203,15 @@ export default function Home() {
             </div>
           </div>
         </details>
-        <details className="secondary-section" id="mentoring">
+        <details className="secondary-section" id="teaching">
           <summary>
-            Teaching & community<span aria-hidden="true">+</span>
+            Teaching & service<span aria-hidden="true">+</span>
           </summary>
           <div className="secondary-content">
             <div id="teaching-record" className="community">
-              <h3>Mentoring & teaching</h3>
-              {profile.mentoring.paragraphs.map((p) => (
-                <p key={p}>{p}</p>
-              ))}
+              <h3>Teaching</h3>
               <div className="experience-list">
-                {profile.mentoring.items.map((x, i) => (
+                {profile.teaching.items.map((x, i) => (
                   <article key={i}>
                     <span>{x.when}</span>
                     <div>
