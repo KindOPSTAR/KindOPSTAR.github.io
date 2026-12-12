@@ -45,7 +45,7 @@ export default function ResearchMap() {
   const { area, paper: selected } = navigation.current;
   const [compact, setCompact] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
-  const [motionPaused, setMotionPaused] = useState(false);
+  const [motionPaused, setMotionPaused] = useState(true);
   const canvas = useRef<HTMLDivElement>(null);
   const layout = useMemo(
     () => layoutUnifiedResearch(categories, area, compact),
@@ -139,10 +139,10 @@ export default function ResearchMap() {
         <div className="unified-actions">
           <Button
             variant="ghost"
-            aria-pressed={motionPaused}
+            aria-pressed={!motionPaused}
             onClick={() => setMotionPaused((paused) => !paused)}
           >
-            {motionPaused ? '▶ Motion' : 'Ⅱ Motion'}
+            {motionPaused ? 'Play motion' : 'Pause motion'}
           </Button>
           <Button
             variant="ghost"
