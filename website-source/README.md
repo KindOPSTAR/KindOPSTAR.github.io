@@ -6,7 +6,7 @@ A responsive academic portfolio based on the existing he-zhang.com website and t
 
 The interactive atlas supports separate dependency-path and chronological layouts, theme filters, title/author/venue search, zoom, focus on a selected branch, a readable list alternative (the mobile default), persistent work details, and directional ancestor/descendant highlighting. A side sheet opens full details with keyboard focus management. Direct predecessor/successor links are distinguished from the transitive lineage. Connections describe thematic research trajectories, not bibliographic citations. Each map node joins to a work using its stable ID.
 
-- `data/profile.json`: publications, projects, biography paragraphs, themes, news, education, industry experience, mentoring, teaching, service, awards, and verified profile links.
+- `data/profile.json`: publications, projects, biography paragraphs, themes, news, education, industry experience, teaching, service, awards, and verified profile links.
 - `data/research-map.json`: short labels, contribution categories, tags, and directed relationships.
 - `data/scholar.json`: last successful citation snapshot, date, author identity, and source.
 - `app/page.tsx`: page structure and introductory text.
